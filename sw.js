@@ -1,5 +1,5 @@
 /* أحاديث للأطفال - service worker (offline cache) */
-const VERSION = 'ahadith-v7-3';
+const VERSION = 'ahadith-v7-4';
 const SCOPE = self.registration.scope; /* root scope of the site */
 const ASSETS = [
   SCOPE,
